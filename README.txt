@@ -1,5 +1,5 @@
 NOTS AFK GUARD — Paper plugin source project
-Author: Chirag Sahu
+Author: NotChirag669
 Target: Paper API 26.3
 Java toolchain: JDK 25
 
