@@ -1,0 +1,15 @@
+name: NOTSAFKGuard
+version: 1.0.0
+main: com.nots.afkguard.NotsAfkGuard
+api-version: '26.3'
+author: Chirag Sahu
+description: A named PvE guard mob for Paper servers.
+commands:
+  notsguard:
+    description: Manage the NOTS AFK GUARD NPC.
+    usage: /notsguard <spawn|remove|status>
+    permission: notsguard.admin
+permissions:
+  notsguard.admin:
+    description: Allows managing the NOTS AFK GUARD NPC.
+    default: op
